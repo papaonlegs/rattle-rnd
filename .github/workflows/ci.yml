@@ -12,7 +12,7 @@ permissions:
 jobs:
   proofs:
     name: The implementation and its proofs
-    runs-on: ubuntu-24.04
+    runs-on: zipline-2vcpu-ubuntu-2404
     timeout-minutes: 60
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
